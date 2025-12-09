@@ -1,13 +1,13 @@
-.Tabs {
-  & ul {
-    display: flex;
-    gap: 16px;
-    list-style: none;
-    cursor: pointer;
-  }
+.Tabs ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
 }
 
-.TabActive {
+.ActiveTab {
   border-bottom: 1px solid var(--green);
 }
 
@@ -18,7 +18,8 @@
   margin: 0 24px;
   padding: 16px !important;
   width: calc(100% - 32px);
-  & em {
-    margin-right: 8px;
-  }
+}
+
+.TabContent em {
+  margin-right: 8px;
 }
